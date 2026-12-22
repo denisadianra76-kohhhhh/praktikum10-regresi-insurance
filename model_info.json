@@ -1,0 +1,43 @@
+{
+  "algoritma": "Gradient Boosting",
+  "dataset": "insurance.csv (biaya asuransi kesehatan)",
+  "jumlah_data": 1337,
+  "fitur": [
+    "age",
+    "bmi",
+    "children",
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "perbandingan": [
+    {
+      "model": "Linear Regression",
+      "cv_r2": 0.7258,
+      "mae": 4177.05,
+      "rmse": 5956.34,
+      "r2": 0.8069
+    },
+    {
+      "model": "Random Forest",
+      "cv_r2": 0.8415,
+      "mae": 2379.67,
+      "rmse": 4231.09,
+      "r2": 0.9026
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_r2": 0.843,
+      "mae": 2499.62,
+      "rmse": 4265.72,
+      "r2": 0.901
+    }
+  ],
+  "versi": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}
